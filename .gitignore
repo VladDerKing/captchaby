@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+*.log
+
+# Local-only agent context (not published)
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
